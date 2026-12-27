@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=Ali%20D.%20Shah&fontSize=70&fontColor=ffffff&fontAlignY=40&desc=Flutter%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20CS%20Student&descSize=18&descAlignY=62&animation=fadeIn&stroke=302b63&strokeWidth=2" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=700&size=24&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&multiline=false&width=750&lines=Hey%2C%20I%27m%20Ali%20D.%20Shah%3BBuilding%20Aurora%20%E2%80%94%20a%20Flutter%20anime%20tracker%3BDesigning%20interfaces%20that%20feel%20right%3BLearning%20German%20%E2%80%94%20A0%20%E2%86%92%20C1%3BTurning%20ideas%20into%20real%20products"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=700&size=24&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&multiline=false&width=750&lines=Hey%2C%20I%27m%20Ali%20D.%20Shah%3BBuilding%20Vault%20%E2%80%94%20a%20Flutter%20anime%20tracker%3BDesigning%20interfaces%20that%20feel%20right%3BLearning%20German%20%E2%80%94%20A0%20%E2%86%92%20C1%3BTurning%20ideas%20into%20real%20products"/>
 
 <br/>
 
@@ -25,7 +25,7 @@ class AliDShah {
   final String name     = "Ali D. Shah";
   final String location = "Kerman, Iran";
   final String role     = "CS Student · Flutter Dev · UI/UX Designer";
-  final String building = "Aurora — anime tracker · Flutter · AniList API";
+  final String building = "Vault — anime tracker · Flutter · AniList API";
   final String goal     = "Become a Product Designer";
 
   final List<String> currentlyLearning = [
@@ -70,12 +70,12 @@ class AliDShah {
 
 <div align="center">
 
-<a href="https://github.com/GoldenTitab/Aurora"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=GoldenTitab&repo=Aurora&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9&cache_seconds=43200" alt="Aurora"/></a>
-<a href="https://github.com/GoldenTitab/Deutsch-Pronunciation"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=GoldenTitab&repo=Deutsch-Pronunciation&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9&cache_seconds=43200" alt="Deutsch Pronunciation"/></a>
+<a href="https://github.com/GoldenTitab/Aurora-Vault"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=GoldenTitab&repo=Aurora-Vault&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9&cache_seconds=43200" alt="Vault"/></a>
+<a href="https://github.com/GoldenTitab/Aurora-Stimme"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=GoldenTitab&repo=Aurora-Stimme&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9&cache_seconds=43200" alt="Stimme"/></a>
 
 </div>
 
-> **Aurora** — A Flutter anime tracker powered by the AniList API: franchise tracking, per-series ratings & notes, gamification (XP, levels, missions, collectible character cards), and a full Persian + English UI.
+> **Vault** — A Flutter anime tracker powered by the AniList API: franchise tracking, per-series ratings & notes, gamification (XP, levels, missions, collectible character cards), and a full Persian + English UI.
 
 <div align="center">
 
